@@ -15,18 +15,18 @@
     "@voxeli/api-contracts": "workspace:*",
     "@voxeli/domain": "workspace:*",
     "@voxeli/localization": "workspace:*",
-    "next": "^16.4.6",
-    "react": "^19.2.8",
-    "react-dom": "^19.2.8",
+    "next": "^16.5.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
     "zod": "^4.6.7"
   },
   "devDependencies": {
-    "@tailwindcss/postcss": "^4.3.3",
+    "@tailwindcss/postcss": "^4.3.5",
     "@types/node": "^22.19.0",
-    "@types/react": "^19.2.14",
-    "@types/react-dom": "^19.2.3",
-    "postcss": "^8.5.6",
-    "tailwindcss": "^4.3.3",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "postcss": "^8.5.34",
+    "tailwindcss": "^4.3.5",
     "typescript": "^5.9.3",
     "vitest": "^4.1.12"
   }
